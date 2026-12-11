@@ -1,0 +1,58 @@
+
+# 🧮 10% Calculator
+
+A simple percentage calculator built with HTML, CSS, and JavaScript to calculate 10% of a given numerical value.
+
+## 📖 Project Overview
+
+This project explores how JavaScript can be used to perform mathematical calculations through a simple web interface.
+
+The goal is to combine frontend development fundamentals with practical functionality.
+
+## 🛠️ Technologies & Tools
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+## ✨ Project Highlights
+
+- Percentage calculation
+- Numerical user input
+- Simple user interface
+- JavaScript mathematical operations
+
+## 💡 Skills Practiced
+
+- HTML structure
+- CSS styling
+- JavaScript fundamentals
+- Arithmetic operations
+- User input handling
+- Logical thinking
+- Problem-solving
+
+## 🚀 Getting Started
+
+1. Download or clone the repository.
+2. Navigate to the `10% calculator` folder.
+3. Open the `index.html` file in your browser.
+
+## 🔮 Future Improvements
+
+- Add customizable percentage values
+- Improve input validation
+- Enhance responsive design
+- Improve accessibility
+- Add more calculation options
+
+## 👩‍💻 Author
+
+**Reyhaneh Gerami**
+
+- [GitHub](https://github.com/reyhanehgr)
+- [LinkedIn](https://www.linkedin.com/in/reyhanehgr/)
+
+---
+
+✨ Small projects, meaningful progress.
